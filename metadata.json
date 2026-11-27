@@ -1,0 +1,6 @@
+{
+  "name": "FactoryFlow",
+  "description": "Order-to-Audit Manufacturing ERP for South Indian Packaged Snacks",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
